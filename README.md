@@ -8,6 +8,12 @@ Papier is a 200 × 200 monochrome watch face by [Norulab](https://norulab.com/).
 
 Install PlatformIO Core 6.2.0. In this directory run `pio run -e watchy-v20`. The output is `.pio/build/watchy-v20/firmware.bin`. The build targets the original ESP32 Watchy revision 2.0. Use the board revision printed on your hardware when choosing firmware. [Watchy library](https://github.com/sqfmi/Watchy/tree/d1d233c43b36cac23bccc6abeae998aa3e27724e) · [Watchy documentation](https://watchy.sqfmi.com/docs/create-watchface/)
 
+## Install on Watchy v2.0
+
+Connect the ESP32 Watchy v2.0 over USB. From the project directory, `pio device list` shows the connected serial ports. Run `pio run -e watchy-v20 -t upload --upload-port PORT`, replacing `PORT` with the port of that Watchy. PlatformIO builds and uploads the firmware with the settings from this project. The upload replaces the current watch firmware. [SQFMI setup and upload guide](https://watchy.sqfmi.com/docs/getting-started/)
+
+With a GitHub account, you can also [download the compiled application from the verified build](https://github.com/Norulab/watchy-papier/actions/runs/47142749028/artifacts/15744673145). Its ZIP contains `firmware.bin` (1,133,152 bytes). The binary’s SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. GitHub lists this artifact through 3 March 2027. The source build command above remains available. The project has been compiled for v2.0 and the image checksum has been verified. A physical watch test is pending.
+
 ## Preview
 
 The BMP comes from the same C++ drawing function that paints the e-paper screen. To regenerate it, compile `qa/apercu.cpp` with C++14 and redirect its output to a PBM image. Convert the PBM to a one-bit BMP at its native resolution. The firmware and the preview use the same headline digit masks. The digit font license is included in `licence-chiffres.txt`.
