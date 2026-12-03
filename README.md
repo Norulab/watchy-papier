@@ -12,7 +12,7 @@ Install PlatformIO Core 6.2.0. In this directory run `pio run -e watchy-v20`. Th
 
 Connect the ESP32 Watchy v2.0 over USB. From the project directory, `pio device list` shows the connected serial ports. Run `pio run -e watchy-v20 -t upload --upload-port PORT`, replacing `PORT` with the port of that Watchy. PlatformIO builds and uploads the firmware with the settings from this project. The upload replaces the current watch firmware. [SQFMI setup and upload guide](https://watchy.sqfmi.com/docs/getting-started/)
 
-With a GitHub account, you can also [download the compiled application from the verified build](https://github.com/Norulab/watchy-papier/actions/runs/47142749028/artifacts/15744673145). Its ZIP contains `firmware.bin` (1,133,152 bytes). The binary’s SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. GitHub lists this artifact through 3 March 2027. The source build command above remains available. The project has been compiled for v2.0 and the image checksum has been verified. A physical watch test is pending.
+The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.0) includes a [direct download of the compiled application](https://github.com/Norulab/watchy-papier/releases/download/v1.0.0/papier-1.0.0-watchy-v20.bin). The file is the application partition for Watchy v2.0. For a first installation, use PlatformIO over USB as described above so it supplies the bootloader and partition table. The binary is 1,133,152 bytes and its SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. A physical watch test is pending.
 
 ## Preview
 
