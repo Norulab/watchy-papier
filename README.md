@@ -16,7 +16,7 @@ The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/rel
 
 ## Watchy V3 hardware preview
 
-The ESP32-S3 edition uses the 8 MB Watchy V3 board profile. The [V3 release](https://github.com/Norulab/watchy-papier/releases/tag/watchy-v3-v1.0.0) provides a merged binary containing the bootloader, partition table, OTA selection data and Papier application. Installing it replaces the firmware and overwrites stored watch settings. A test on a physical Watchy V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/) · [Assembly, USB and reset instructions](https://watchy.sqfmi.com/docs/getting-started/)
+The ESP32-S3 edition uses the 8 MB Watchy V3 board profile. The V3 build produces a merged binary containing the bootloader, partition table, OTA selection data and Papier application. Installing it replaces the firmware and overwrites stored watch settings. A test on a physical Watchy V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/) · [Assembly, USB and reset instructions](https://watchy.sqfmi.com/docs/getting-started/)
 
 To build from source with PlatformIO Core 6.2.0, use its Python environment and run the following commands at the project root.
 
