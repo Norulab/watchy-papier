@@ -14,6 +14,19 @@ Connect the ESP32 Watchy v2.0 over USB. From the project directory, `pio device 
 
 The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.0) includes a [direct download of the compiled application](https://github.com/Norulab/watchy-papier/releases/download/v1.0.0/papier-1.0.0-watchy-v20.bin). The file is the application partition for Watchy v2.0. For a first installation, use PlatformIO over USB as described above so it supplies the bootloader and partition table. The binary is 1,133,152 bytes and its SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. A physical watch test is pending.
 
+## Watchy V3 hardware preview
+
+The ESP32-S3 edition uses the 8 MB Watchy V3 board profile. The [V3 release](https://github.com/Norulab/watchy-papier/releases/tag/watchy-v3-v1.0.0) provides a merged binary containing the bootloader, partition table, OTA selection data and Papier application. Installing it replaces the firmware and overwrites stored watch settings. A test on a physical Watchy V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/) · [Assembly, USB and reset instructions](https://watchy.sqfmi.com/docs/getting-started/)
+
+To build from source with PlatformIO Core 6.2.0, use its Python environment and run the following commands at the project root.
+
+```sh
+pio run -e watchy-v3
+python qa/gallery_v3.py
+```
+
+The second command verifies both ESP32-S3 image headers, checks the 8 MB partition table and compares all four components with the merged output at their target offsets. It writes `.pio/build/watchy-v3/papier-watchy-v3-merged.bin`. For a USB installation from the source project, identify the V3 serial port with `pio device list`, enter bootloader mode as described by SQFMI and run `pio run -e watchy-v3 -t upload --upload-port PORT`. Press the Watchy reset button after the upload.
+
 ## Preview
 
 The BMP comes from the same C++ drawing function that paints the e-paper screen. To regenerate it, compile `qa/apercu.cpp` with C++14 and redirect its output to a PBM image. Convert the PBM to a one-bit BMP at its native resolution. The firmware and the preview use the same headline digit masks. The digit font license is included in `licence-chiffres.txt`.

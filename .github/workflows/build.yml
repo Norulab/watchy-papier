@@ -1,4 +1,4 @@
-name: Build Watchy v2 firmware
+name: Build Papier for Watchy
 on:
   push:
     branches: [main]
@@ -21,4 +21,22 @@ jobs:
         with:
           name: papier-watchy-v20
           path: .pio/build/watchy-v20/firmware.bin
+          if-no-files-found: error
+  watchy-v3:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install PlatformIO
+        run: python -m pip install platformio==6.2.0
+      - name: Compile for Watchy V3
+        run: pio run -e watchy-v3
+      - name: Merge and verify the four firmware components
+        run: python qa/gallery_v3.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: papier-watchy-v3-merged
+          path: .pio/build/watchy-v3/papier-watchy-v3-merged.bin
           if-no-files-found: error
