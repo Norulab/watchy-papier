@@ -14,7 +14,11 @@ Connect the ESP32 Watchy v2.0 over USB. From the project directory, `pio device 
 
 The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.0) includes a [direct download of the compiled application](https://github.com/Norulab/watchy-papier/releases/download/v1.0.0/papier-1.0.0-watchy-v20.bin). The file is the application partition for Watchy v2.0. For a first installation, use PlatformIO over USB as described above so it supplies the bootloader and partition table. The binary is 1,133,152 bytes and its SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. A physical watch test is pending.
 
-## Watchy V3 hardware preview
+## Watchy V3 offline USB preview
+
+For the **8 MB ESP32-S3 Watchy V3**, download the [Papier 1.0.1 firmware and matching source archive](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.1-watchy-v3-offline). The [USB installation guide](https://norulab.com/en/watch-faces/#papier-watchy-v3) opens ESP Launchpad with the correct image. Flashing replaces the installed firmware and can overwrite watch settings. Set the time with the watch buttons under **Menu → Set Time**. This edition runs offline. Startup was checked in emulation. Testing on a physical V3 is pending. [Offline edition source and build instructions](https://github.com/Norulab/watchy-papier/tree/v1.0.1-watchy-v3-offline)
+
+## Build the original Watchy V3 preview on this branch
 
 The ESP32-S3 edition uses the 8 MB Watchy V3 board profile. The V3 build produces a merged binary containing the bootloader, partition table, OTA selection data and Papier application. Installing it replaces the firmware and overwrites stored watch settings. A test on a physical Watchy V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/) · [Assembly, USB and reset instructions](https://watchy.sqfmi.com/docs/getting-started/)
 
