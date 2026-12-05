@@ -14,11 +14,11 @@ Connect the ESP32 Watchy v2.0 over USB. From the project directory, `pio device 
 
 The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.0) includes a [direct download of the compiled application](https://github.com/Norulab/watchy-papier/releases/download/v1.0.0/papier-1.0.0-watchy-v20.bin). The file is the application partition for Watchy v2.0. For a first installation, use PlatformIO over USB as described above so it supplies the bootloader and partition table. The binary is 1,133,152 bytes and its SHA-256 is `1869509ce7f083b14beaf34eee249988da50c0195d259ddf7e9d5fd94a38569c`. A physical watch test is pending.
 
-## Watchy V3 offline preview 1.0.1
+## Watchy V3 offline USB preview 1.0.1
 
-[Download Papier for Watchy V3](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.1-watchy-v3-offline). The release contains the merged USB image and the source. It targets the **8 MB ESP32-S3 Watchy V3**. Installing it replaces the current firmware and can overwrite watch settings. A physical Watchy V3 test is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/)
+On an **8 MB ESP32-S3 Watchy V3**, use the [USB installation guide](https://norulab.com/en/watch-faces/#papier-watchy-v3) or download the [firmware and matching source archive](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.1-watchy-v3-offline). Flashing replaces the installed firmware and can overwrite watch settings. Startup was checked in emulation. Testing on a physical V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/)
 
-The offline edition reads the watch clock and displays the time, weekday and date. To set local time, open **Menu → Set Time**. Down increases the selected value and Up decreases it. Menu advances to the next field, Back returns to the previous one, and Menu on the day field saves the changes. Time is set manually. [Source, build and USB instructions](offline/README.md)
+The offline edition reads the watch clock and displays the time, weekday and date. To set local time, open **Menu → Set Time**. Down increases the selected value and Up decreases it. Menu advances to the next field, Back returns to the previous field, and Menu on the day field saves the changes. [Source and build instructions](offline/README.md)
 
 ## Preview
 
