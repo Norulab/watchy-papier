@@ -25,3 +25,7 @@ The offline edition reads the watch clock and displays the time, weekday and dat
 The BMP comes from the same C++ drawing function that paints the e-paper screen. To regenerate it, compile `qa/apercu.cpp` with C++14 and redirect its output to a PBM image. Convert the PBM to a one-bit BMP at its native resolution. The firmware and the preview use the same headline digit masks. The digit font license is included in `licence-chiffres.txt`.
 
 The version 1.0.0 application binary was compiled for ESP32 using the Arduino Watchy pin mapping. Esptool confirmed its internal checksum and hash. Physical operation is unverified. The gallery submission uses the rendered 200 × 200 BMP and the source repository.
+
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+
+[Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/)
