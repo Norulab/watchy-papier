@@ -1,0 +1,7 @@
+{
+  "name": "WatchyOffline",
+  "version": "1.0.1",
+  "description": "Norulab's offline Watchy V3 adaptation of SQFMI Watchy 1.4.15",
+  "frameworks": "arduino",
+  "platforms": "espressif32"
+}

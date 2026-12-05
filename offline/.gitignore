@@ -1,0 +1,4 @@
+/components/esp_hw_support/
+/sdkconfig.watchy-v3
+/sdkconfig.watchy-v3.old
+/dependencies.lock

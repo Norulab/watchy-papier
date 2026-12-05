@@ -9,15 +9,17 @@ import sys
 from tempfile import TemporaryDirectory
 
 
-def build_image(build, packages, output):
+def build_image(build, packages, output, *, sdk_ota=False):
     framework = packages / "framework-arduinoespressif32" / "tools"
     esptool = [sys.executable, packages / "tool-esptoolpy" / "esptool.py", "--chip", "esp32s3"]
     parts = {
         0x0000: build / "bootloader.bin",
         0x8000: build / "partitions.bin",
-        0xE000: framework / "partitions" / "boot_app0.bin",
+        0xE000: build / "ota_data_initial.bin" if sdk_ota else framework / "partitions" / "boot_app0.bin",
         0x10000: build / "firmware.bin",
     }
+    if sdk_ota and parts[0xE000].read_bytes() != b"\xff" * 8192:
+        raise ValueError("Unexpected initial OTA data for the offline image")
     for offset in (0x0000, 0x10000):
         report = subprocess.check_output([*esptool, "image_info", "-v", "2", parts[offset]], text=True)
         if not all(re.search(pattern, report, re.M | re.I) for pattern in (
