@@ -26,7 +26,7 @@ The BMP comes from the same C++ drawing function that paints the e-paper screen.
 
 The version 1.0.0 application binary was compiled for ESP32 using the Arduino Watchy pin mapping. Esptool confirmed its internal checksum and hash. Physical operation is unverified. The gallery submission uses the rendered 200 × 200 BMP and the source repository.
 
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" alt="Norulab" width="56" height="56"></a>
 
 ## Papier on other watches
 
