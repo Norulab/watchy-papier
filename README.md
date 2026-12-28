@@ -37,6 +37,6 @@ These paid editions install directly from their stores.
 [<img src="https://norulab.com/assets/portfolio/papier-wear-ambient.webp" width="145" alt="Wear OS in always-on mode with only the time and rule">](https://norulab.com/en/watch-faces/papier-wear-os/)
 
 - [Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/) · Compare round and rectangular layouts and check compatibility on Connect IQ.
-- [Papier for Wear OS](https://norulab.com/en/watch-faces/papier-wear-os/) · Try four colour palettes and switch between active and always-on views.
+- [Papier for Wear OS](https://norulab.com/en/watch-faces/papier-wear-os/) · Try four colour palettes and switch between active and always-on views. · [Explore the Wear OS collection](https://norulab.com/en/watch-faces/wear-os/)
 
 [Ask Norulab about a custom watch face for your device](https://norulab.com/en/watch-faces/#watch-face-licensing)
