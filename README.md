@@ -20,6 +20,10 @@ On an **8 MB ESP32-S3 Watchy V3**, use the [USB installation guide](https://noru
 
 The offline edition reads the watch clock and displays the time, weekday and date. To set local time, open **Menu → Set Time**. Down increases the selected value and Up decreases it. Menu advances to the next field, Back returns to the previous field, and Menu on the day field saves the changes. [Source and build instructions](offline/README.md)
 
+## Share a hardware test
+
+If you have tried Papier on a physical Watchy, tell us how the first startup went and whether the time and date stayed correct after waking the watch. Please include the board revision and the installation method. You can [open a public issue](https://github.com/Norulab/watchy-papier/issues/new) or send a private report from the [v2.0 guide](https://norulab.com/en/watch-faces/#papier-watchy-v2) or [V3 guide](https://norulab.com/en/watch-faces/#papier-watchy-v3). Please omit serial numbers and personal information from screenshots.
+
 ## Preview
 
 The BMP comes from the same C++ drawing function that paints the e-paper screen. To regenerate it, compile `qa/apercu.cpp` with C++14 and redirect its output to a PBM image. Convert the PBM to a one-bit BMP at its native resolution. The firmware and the preview use the same headline digit masks. The digit font license is included in `licence-chiffres.txt`.
