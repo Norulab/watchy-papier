@@ -26,6 +26,12 @@ The standalone firmware above replaces your current installation. If you already
 
 Norulab compiled a local ninth-face prototype for v2.0 and V3 with ESPHome 2026.6.5, the Arduino framework and a locally adjusted e-paper driver. The test used placeholder network settings. Hardware testing is pending. The downloads on this page are standalone Watchy builds.
 
+## Testing Papier with CircuitPython on Watchy v2.0
+
+Do you already run [CircuitPython on a Watchy v2.0](https://circuitpython.org/board/sqfmi_watchy/)? [Contact Norulab](mailto:contact@norulab.com?subject=Papier%20Watchy%20v2.0%20CircuitPython%20test) if you can test the local Python prototype on battery. The downloads above are C++ firmware builds. Please keep your current firmware for this test.
+
+The prototype reads the PCF8563 clock and requests deep sleep until the next minute. With CircuitPython 11.0.1, the three modules compiled and the simulated output matched the C++ drawing for 1,440 minutes and 366 calendar dates. Sleep timing was simulated. We need a physical check of the first wake, the next ten minute changes and the battery level before and after the test. Please include the board revision and CircuitPython version. A USB connection can prevent true deep sleep.
+
 ## Share a hardware test
 
 If you have tried Papier on a physical Watchy, tell us how the first startup went and whether the time and date stayed correct after waking the watch. Please include the board revision and the installation method. You can [open a public issue](https://github.com/Norulab/watchy-papier/issues/new) or send a private report from the [v2.0 guide](https://norulab.com/en/watch-faces/#papier-watchy-v2) or [V3 guide](https://norulab.com/en/watch-faces/#papier-watchy-v3). Please omit serial numbers and personal information from screenshots.
