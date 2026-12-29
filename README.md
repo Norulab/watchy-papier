@@ -20,6 +20,12 @@ On an **8 MB ESP32-S3 Watchy V3**, use the [USB installation guide](https://noru
 
 The offline edition reads the watch clock and displays the time, weekday and date. To set local time, open **Menu → Set Time**. Down increases the selected value and Up decreases it. Menu advances to the next field, Back returns to the previous field, and Menu on the day field saves the changes. [Source and build instructions](offline/README.md)
 
+## Using the drawing code with ESPHome
+
+The standalone firmware above replaces your current installation. If you already use [ESPHome for Watchy](https://github.com/multipolygon/esphome-for-watchy), the [drawing function](src/papier.h) and [digit masks](src/headline.h) can be used in a separate build. Keep the [digit notices](licence-chiffres.txt) with the masks.
+
+Norulab compiled a local ninth-face prototype for v2.0 and V3 with ESPHome 2026.6.5, the Arduino framework and a locally adjusted e-paper driver. The test used placeholder network settings. Hardware testing is pending. The downloads on this page are standalone Watchy builds.
+
 ## Share a hardware test
 
 If you have tried Papier on a physical Watchy, tell us how the first startup went and whether the time and date stayed correct after waking the watch. Please include the board revision and the installation method. You can [open a public issue](https://github.com/Norulab/watchy-papier/issues/new) or send a private report from the [v2.0 guide](https://norulab.com/en/watch-faces/#papier-watchy-v2) or [V3 guide](https://norulab.com/en/watch-faces/#papier-watchy-v3). Please omit serial numbers and personal information from screenshots.
