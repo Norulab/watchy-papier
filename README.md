@@ -8,6 +8,8 @@ Papier is a 200 × 200 monochrome watch face by [Norulab](https://norulab.com/).
 
 For a choice of 15 faces on the same watch, explore [Atelier for Watchy](https://norulab.com/en/watch-faces/#atelier-watchy). The [collection firmware](https://github.com/Norulab/watchy-collection/releases/tag/v1.0.0) is a separate installation. Check your board version before flashing.
 
+[Papier for Watchy on OSRTOS](https://osrtos.com/projects/papier-for-watchy/) · Project overview and links to the source code and offline V3 guide.
+
 ## Build for Watchy v2.0
 
 Install PlatformIO Core 6.2.0. In this directory run `pio run -e watchy-v20`. The output is `.pio/build/watchy-v20/firmware.bin`. The build targets the original ESP32 Watchy revision 2.0. Use the board revision printed on your hardware when choosing firmware. [Watchy library](https://github.com/sqfmi/Watchy/tree/d1d233c43b36cac23bccc6abeae998aa3e27724e) · [Watchy documentation](https://watchy.sqfmi.com/docs/create-watchface/)
