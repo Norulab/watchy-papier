@@ -2,6 +2,8 @@
 
 [![As seen on Open Source Alternatives](https://www.opensourcealternatives.to/badge-osa.svg)](https://www.opensourcealternatives.to)
 
+[![Papier for Watchy on OSSDrop](https://ossdrop.com/badge/papier-for-watchy)](https://ossdrop.com/tool/papier-for-watchy)
+
 Papier is a 200 × 200 monochrome watch face by [Norulab](https://norulab.com/). Large serif numerals sit above a fine rule, followed by the weekday and date. The time uses the 24-hour clock. The face reads the watch’s RTC and draws once per normal watch-face refresh.
 
 ![Papier at 10:08 on Thursday 3 December](qa/papier.bmp)
