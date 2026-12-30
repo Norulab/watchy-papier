@@ -22,6 +22,8 @@ The [Papier 1.0.0 hardware preview](https://github.com/Norulab/watchy-papier/rel
 
 ## Watchy V3 offline USB preview 1.0.1
 
+**USB · Phosphore / Papier** · [Español](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-es.md) · [Français](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-fr.md) · [Català](https://github.com/Norulab/.github/blob/main/profile/instalacion-usb-ca.md)
+
 On an **8 MB ESP32-S3 Watchy V3**, use the [USB installation guide](https://norulab.com/en/watch-faces/#papier-watchy-v3) or download the [firmware and matching source archive](https://github.com/Norulab/watchy-papier/releases/tag/v1.0.1-watchy-v3-offline). Flashing replaces the installed firmware and can overwrite watch settings. Startup was checked in emulation. Testing on a physical V3 is pending. [SQFMI hardware revisions](https://watchy.sqfmi.com/docs/hardware/)
 
 The offline edition reads the watch clock and displays the time, weekday and date. To set local time, open **Menu → Set Time**. Down increases the selected value and Up decreases it. Menu advances to the next field, Back returns to the previous field, and Menu on the day field saves the changes. [Source and build instructions](offline/README.md)
